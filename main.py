@@ -14,7 +14,7 @@ def main() -> None:
         os.makedirs(folder, exist_ok=True)
         with open(os.path.join(folder, "entry.txt"), "w", encoding="utf-8") as fh:
             fh.write(LINE + "\n")
-    print(LINE)  # first person, under 160 characters
+    print(LINE)  # the toaster stands by its golden-brown verdict
 
 
 if __name__ == "__main__":
